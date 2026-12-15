@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Yannick Schmutz"
 title_separator          : "-"
 name                     : &name "Yannick Schmutz"
-description              : &description "Yannick Schmutz - Economist, University of Fribourg. Research in urban and regional economics, economic geography, and firm dynamics."
+description              : &description "Yannick Schmutz - Applied economist, University of Fribourg. Research in urban and regional economics and law and economics, with a focus on firm dynamics."
 url                      : https://yannickschmutz.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "yannickschmutz/yannickschmutz.github.io"
